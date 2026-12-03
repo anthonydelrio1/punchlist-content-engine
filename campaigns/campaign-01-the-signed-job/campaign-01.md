@@ -28,7 +28,7 @@ Global rules: no price, no term length, no guarantee, no client results. Every C
 | 11 | V8 Why I built Punchlist | Story: behind the scenes |
 | 12 | V9 The ledger | — |
 | 13 | — | Carousel C4: The ledger, stage by stage |
-| 14 | V10 Who this is for (and who it isn't) | Story: "DM LEDGER" reminder |
+| 14 | V10 Who this is for (and who it isn't) | Story: "DM FIT" reminder |
 
 ---
 
@@ -49,7 +49,7 @@ Now the expensive source. Same four grand, about thirteen leads. But they're scr
 That's about thirteen hundred per signed job. Cheaper — and your estimator wasted way less time.
 These are made-up numbers, so do it with yours. Leads, real conversations, estimates, signed jobs. Divide what you spent by signed jobs.
 If you can't fill in those four numbers, that's the actual problem.
-If you want the sheet we use to track this, DM me 'LEDGER'."
+If you want the sheet we use to track this, DM me 'SHEET'."
 9 Retention: open on the paradox; numbers appear on screen as spoken; reveal at ~60%.
 10 Payoff: the formula spend ÷ signed jobs, and the four-stage count.
 11 Camera: Set A, medium close-up, two-angle cut (punch-in on each number).
@@ -63,39 +63,40 @@ If you want the sheet we use to track this, DM me 'LEDGER'."
 19 Caption: "Cost per lead tells you what you paid. Cost per signed job tells you what worked.
 Leads → real conversations → estimates → signed jobs. Divide spend by the last number.
 (Numbers in the video are an example — run yours.)
-Want the tracking sheet? DM me LEDGER."
-20 CTA: DM "LEDGER"
+Want the tracking sheet? DM me SHEET."
+20 CTA: DM "SHEET"
 21 Platforms: IG Reel (primary) · TikTok (same) · YouTube Shorts title "Why Your Cheapest Leads Cost the Most" · LinkedIn: post as native video + caption rewritten as a 5-line text post · Facebook: Reel cross-post.
-22 Success metrics: saves ≥ 2% of reach; ≥ 3 LEDGER DMs from remodelers; 3-sec hold ≥ 60%.
+22 Success metrics: saves ≥ 2% of reach; ≥ 3 SHEET DMs from remodelers; 3-sec hold ≥ 60%.
 
 ## V2 — Seven contractors before you
 1 Objective: name the shared-lead pain with a real, sourced line · 2 K&B + general · 3 Owner using marketplaces · 4 Problem-aware · 5 Pillar: C Commentary
 6 Hooks:
-a) "One contractor called every lead he bought. Every homeowner had already heard from about seven others."
+a) "A contractor wrote this about the leads he bought: every one had been contacted by at least seven other contractors."
 b) "If you're the eighth call, you're not a contractor. You're a price check."
 c) "Shared leads don't just cost money. They train homeowners to shop you on price."
 d) "Here's why your close rate on marketplace leads is so low — and it's not your sales skills."
 e) "The race to call first is a race you can't win."
 7 Selected: (a)
 8 Script:
-"I read a review from a contractor who called every lead he bought. Every homeowner had already heard from about seven other contractors.
+"A contractor left a review about the leads he'd paid for. Here's what he wrote: 'All of them had been reached out to by at least 7 different contractors.'
+[ON SCREEN: exact quote · Contractor review, Trustpilot, 2026]
 Think about what that does. By the time you call, the homeowner's tired, they've got four quotes coming, and the only thing left to compare is price.
 That's not a sales problem. That's a setup problem.
-You didn't lose on skill. You lost because you were call number eight.
+You didn't lose on skill. You lost because you were one of eight-plus calls.
 The fix isn't calling faster. It's getting homeowners who came to you — who saw your actual work, raised their hand for your company, and got screened before you ever spent time on them.
 That's the difference between buying a lead and building a pipeline.
-If you're stuck in the race to call first and want to see what the other way looks like, DM me 'LEDGER'."
-9 Retention: start mid-story; "call number eight" line as the reversal at ~45%.
+If you're stuck in the race to call first and want to see what the other way looks like, DM me 'SEVEN'."
+9 Retention: open on the quote; "one of eight-plus calls" as the reversal at ~45%.
 10 Payoff: reframe — low close rate on shared leads is structural, not personal.
 11–12 Set A, medium shot.
 13 B-roll: phone ringing out, multiple missed-call screen (mock, no real names), finished bath photos from owner portfolio [owner to supply].
 14 Screen: none.
-15 Editing: on-screen "7" counter animates as he talks; source note "Contractor review, Trustpilot, 2026".
-16 Emphasis: "call number eight", "setup problem".
-17 Thumbnail: phone with "8th call" badge.
-18 Text: "YOU WERE CALL #8"
-19 Caption: "A contractor wrote that every homeowner he called had already heard from about seven others. That's not a sales problem — it's a setup problem. DM LEDGER to see the other way."
-20 CTA: DM "LEDGER" · 21 Same as V1; avoid naming marketplaces in any paid boost.
+15 Editing: exact quote on screen while read; source note "Contractor review, Trustpilot, 2026".
+16 Emphasis: "at least 7", "setup problem".
+17 Thumbnail: phone with "7+" badge.
+18 Text: "7+ CALLS BEFORE YOURS"
+19 Caption: "A contractor wrote that every homeowner he called had already heard from about seven others. That's not a sales problem — it's a setup problem. DM SEVEN to see the other way."
+20 CTA: DM "SEVEN" · 21 Same as V1; avoid naming marketplaces in any paid boost.
 22 Metrics: comments describing own experience ≥ 10; shares ≥ 1% of reach.
 
 ## V3 — The first five minutes after a bath inquiry
@@ -114,7 +115,7 @@ They answer. That lands in the CRM with the project type tagged.
 If they fit, they get a link to book an estimate on the remodeler's real calendar. If they don't answer, they get a follow-up the next morning, and again two days later.
 The owner didn't touch any of it. He wakes up and there's an estimate on his calendar with a note: bathroom, wants to start in spring, budget in range.
 Speed to lead isn't about answering the phone faster. It's about not needing to.
-Want to see this built for your company? DM me 'LEDGER'."
+Want to see this built for your company? DM me 'FIVE'."
 9 Retention: visible clock timestamp; each step appears live.
 10 Payoff: concrete sequence of capture → qualify → book → follow up.
 11–14 Set C. Screen recording of [owner's demo CRM/booking flow — must be a real working demo account, not mocked results; use a fake homeowner named "Test Homeowner"].
@@ -122,8 +123,8 @@ Want to see this built for your company? DM me 'LEDGER'."
 16 Emphasis: "didn't touch any of it".
 17 Thumbnail: phone notification "New estimate booked".
 18 Text: "9:47 PM → BOOKED"
-19 Caption: "Form at 9:47 PM. Text in 60 seconds. Qualified. Booked. Owner asleep. This is what speed to lead should look like. DM LEDGER."
-20 CTA: DM "LEDGER" · 21 YouTube Shorts title "What Happens After a Remodeling Lead Comes In".
+19 Caption: "Form at 9:47 PM. Text in 60 seconds. Qualified. Booked. Owner asleep. This is what speed to lead should look like. DM FIVE."
+20 CTA: DM "FIVE" · 21 YouTube Shorts title "What Happens After a Remodeling Lead Comes In".
 22 Metrics: avg watch % ≥ 50; DMs ≥ 3.
 QA flag: requires a working demo flow. If none exists, swap V3 for a whiteboard version.
 
@@ -167,21 +168,21 @@ e) "Your ads and your sales cycle need to match."
 7 Selected: (b)
 8 Script:
 "Kitchens are your biggest jobs. They might be your worst ads.
-Here's why. A homeowner thinking about a kitchen is usually months from signing. Survey data from Houzz puts kitchen planning around eight months, bathrooms closer to five. [VERIFY before publish.]
+Here's why. A homeowner thinking about a kitchen is usually months from signing. A 2020 Houzz survey put kitchen planning around eight months and bathrooms closer to five. [VERIFY wording against source before publish.]
 So if you run kitchen ads, a lot of the people raising their hand are still dreaming. Your estimator drives out, measures everything, and they 'want to think about it' — for half a year.
-Bathrooms are still a solid ticket — midrange remodels are in the mid-twenties nationally — but the decision cycle's shorter. You find out faster what's working.
+Bathrooms are still a solid ticket — the 2025 Cost vs Value report puts the national average cost of a midrange bath remodel in the mid-twenties — and the decision cycle's shorter. You find out faster what's working.
 So I'd lead with bath. Use those signed jobs to learn your numbers. Then layer in kitchens with a longer follow-up plan built for that timeline.
-Match the ad to the sales cycle. If you want help mapping that for your market, DM me 'LEDGER'."
+Match the ad to the sales cycle. If you want help mapping that for your market, DM me 'BATH'."
 9 Retention: contrarian hook; one clean visual comparing timelines.
 10 Payoff: a sequencing rule (bath first, kitchens with longer nurture).
 11–12 Set A. 13 B-roll: finished bath/kitchen portfolio photos [owner to supply or licensed stock].
 14 Screen: timeline bar graphic (Design template).
-15 Editing: on-screen source "Houzz & Home study; JLC Cost vs Value 2025".
+15 Editing: on-screen source "Houzz & Home 2020 · Cost vs Value 2025 (national avg cost)".
 16 Emphasis: "match the ad to the sales cycle".
 17 Thumbnail: kitchen photo with red X, bath with green check.
 18 Text: "LEAD WITH BATHS"
-19 Caption: "Kitchens are bigger jobs but longer decisions. Baths still carry a strong ticket and move faster — so you learn your numbers sooner. Sources on screen. DM LEDGER."
-20 CTA: DM "LEDGER" · 22 Metrics: qualified K&B DMs ≥ 2; comment debate is fine.
+19 Caption: "Kitchens are bigger jobs but longer decisions. Baths still carry a strong ticket and move faster — so you learn your numbers sooner. Sources on screen. DM BATH."
+20 CTA: DM "BATH" · 22 Metrics: qualified K&B DMs ≥ 2; comment debate is fine.
 QA flag: two statistics — verify against sources before publish.
 
 ## V6 — Three questions before you sign with any agency
@@ -199,7 +200,7 @@ One: 'If we stop working together, what do I keep?' The ad accounts, the pages, 
 Two: 'What's your written definition of a qualified estimate?' If they can't write it down, they'll count anything.
 Three: 'Will you report to me on signed jobs, or just leads?' Leads are easy to inflate. Signed jobs aren't.
 None of these are gotchas. A good partner answers all three in a minute.
-And if you want to ask me those three questions, DM me 'LEDGER' and we'll get on a call."
+And if you want to ask me those three questions, DM me 'VET' and we'll get on a call."
 [OWNER: confirm Punchlist's own answers to all three are ones you'd say on a call — esp. asset ownership.]
 9 Retention: numbered, fast, each under 15 seconds.
 10 Payoff: a vetting checklist.
@@ -208,8 +209,8 @@ And if you want to ask me those three questions, DM me 'LEDGER' and we'll get on
 15 Editing: number cards; tight.
 17 Thumbnail: "3 QUESTIONS" with founder.
 18 Text: "ASK THIS BEFORE YOU SIGN"
-19 Caption: "1) What do I keep if we stop? 2) Write down 'qualified.' 3) Will you report on signed jobs? Any good partner answers in a minute — including us. DM LEDGER."
-20 CTA: DM "LEDGER" · 22 Metrics: shares ≥ 1.5% of reach.
+19 Caption: "1) What do I keep if we stop? 2) Write down 'qualified.' 3) Will you report on signed jobs? Any good partner answers in a minute — including us. DM VET."
+20 CTA: DM "VET" · 22 Metrics: shares ≥ 1.5% of reach.
 
 ## V7 — The leads you already paid for
 1 Objective: practical value — reactivate old estimates · 2 K&B · 3 Owner with old estimates in a pile · 4 Problem-aware · 5 Pillar: B Demo
@@ -226,7 +227,7 @@ Every remodeler has a list of homeowners who said 'we'll think about it.' Most g
 Here's what I'd do. Pull every open estimate from the last twelve months. Sort by project size. Then send a short, human text — something like: 'Hi Sarah, it's [name] from [company]. Still thinking about the bathroom? We've got an opening in [month] if timing works.'
 No discount. No pressure. Just a door open.
 Then track it: how many replied, how many rebooked, how many signed. That's real revenue from money you already spent.
-We build this follow-up into every system. If you want the text templates, DM me 'FOLLOWUP'."
+If you want the text templates, DM me 'FOLLOWUP'."
 9 Retention: example text appears on a phone mockup.
 10 Payoff: a reactivation play anyone can run tonight.
 11–14 Set C; phone mockup in Design template; spreadsheet with fake data labeled "example".
@@ -252,13 +253,13 @@ What I kept seeing was [REAL PATTERN — e.g. owners paying for leads they could
 The moment that stuck with me: [ONE SPECIFIC, TRUE MOMENT].
 So we built Punchlist around one rule: if we can't show it on the path to a signed job, it doesn't count.
 We work with established remodelers who already do great work and need the pipeline to match.
-If that's you, DM me 'LEDGER'."
+If that's you, DM me 'WHY'."
 11–12 Set A, warmer light, slower pace; optional walk-and-talk.
 13 B-roll: founder working, reviewing a dashboard, on a call (no client data visible).
 17 Thumbnail: founder portrait, serious.
 18 Text: "WHY I BUILT THIS"
-19 Caption: owner to draft from final story (template: "[one-line story]. That's why we track to the signed job. DM LEDGER.")
-20 CTA: DM "LEDGER" · 22 Metrics: profile visits ≥ 3% of reach; follows.
+19 Caption: owner to draft from final story (template: "[one-line story]. That's why we track to the signed job. DM WHY.")
+20 CTA: DM "WHY" · 22 Metrics: profile visits ≥ 3% of reach; follows.
 QA flag: BLOCKED until the owner supplies real background details.
 
 ## V9 — The ledger
@@ -302,21 +303,21 @@ e) "If you have more capacity than estimates, watch this."
 You run an established remodeling company — kitchens, baths, or other high-ticket work. Your crews do great work. Referrals have carried you, but they come and go.
 You've got room on the schedule for more estimates, and you want to know exactly what a signed job costs you.
 Who we're not for: if you're just starting out, if you can't take on more work right now, or if you want the cheapest leads possible. That's fine — we're just not the right fit, and I'll tell you that on the call.
-If you are who I described, DM me 'LEDGER'. We'll ask a couple of questions, and if it makes sense, we'll book a call to look at your market."
+If you are who I described, DM me 'FIT'. We'll ask a couple of questions, and if it makes sense, we'll book a call to look at your market."
 9 Retention: exclusion creates curiosity.
 10 Payoff: clear self-qualification.
 11–12 Set A, direct-to-camera, steady.
 17 Thumbnail: "NOT FOR EVERYONE".
 18 Text: "WHO WE TURN AWAY"
-19 Caption: "Built for established remodelers with great work and room for more estimates. Not for startups or cheapest-lead shoppers. If that's you, DM LEDGER."
-20 CTA: DM "LEDGER" → qualification → book call
-22 Metrics: booked calls ≥ 2 from campaign; qualified-DM rate ≥ 50% of DMs.
+19 Caption: "Built for established remodelers with great work and room for more estimates. Not for startups or cheapest-lead shoppers. If that's you, DM FIT."
+20 CTA: DM "FIT" → qualification → book call
+22 Metrics: booked calls ≥ 2 from campaign; qualified-DM rate tracked as baseline (no target until campaign 1 data).
 
 ---
 
 ## Carousels (copy)
-C1 The signed-job math (6 slides): 1 "Your cheapest leads might be your most expensive jobs" · 2 Leads → conversations → estimates → signed · 3 Example A: $4,000 → 2 signed = $2,000/job · 4 Example B: $4,000 → 3 signed ≈ $1,333/job · 5 "Example numbers — run yours" + formula · 6 "DM LEDGER for the tracking sheet"
-C2 Qualified, written down (7 slides): cover · one slide per criterion (owner-confirmed) · CTA "DM QUALIFIED"
+C1 The signed-job math (6 slides): 1 "Your cheapest leads might be your most expensive jobs" · 2 Leads → conversations → estimates → signed · 3 Example A: $4,000 → 2 signed = $2,000/job · 4 Example B: $4,000 → 3 signed ≈ $1,333/job · 5 "Example numbers — run yours" + formula · 6 "DM FIT for the tracking sheet"
+C2 Qualified, written down (7 slides): cover · one slide per criterion (owner-confirmed) · CTA "DM FIT"
 C3 Ask this before you sign (5 slides): cover · 3 questions · CTA
 C4 The ledger (7 slides): cover · 5 stages with "what a stall here means" · CTA
 

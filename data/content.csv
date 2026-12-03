@@ -1,15 +1,15 @@
-id,campaign,day,format,title,pillar,awareness,industry,cta_keyword,status,approved_by,approved_at,raw_file,final_file,thumbnail_file,metricool_post_id,published_url,notes
-C01-V01,C01,1,reel,Cost per lead is the wrong number,A Education,problem-aware,K&B,LEDGER,OWNER_REVIEW_SCRIPT,,,,,,,,
-C01-C1,C01,2,carousel,The signed-job math,A Education,problem-aware,K&B,LEDGER,OWNER_REVIEW_SCRIPT,,,,,,,,
-C01-V02,C01,3,reel,Seven contractors before you,C Commentary,problem-aware,K&B,LEDGER,OWNER_REVIEW_SCRIPT,,,,,,,,
-C01-V03,C01,4,reel,The first five minutes,B Demo,solution-aware,K&B,LEDGER,BLOCKED,,,,,,,,Needs working demo booking flow or swap to whiteboard
-C01-V04,C01,5,reel,What qualified should mean,B Demo,solution-aware,K&B,QUALIFIED,BLOCKED,,,,,,,,Owner must confirm 5 qualification criteria
-C01-C2,C01,6,carousel,Qualified written down,B Demo,solution-aware,K&B,QUALIFIED,BLOCKED,,,,,,,,Depends on C01-V04 criteria
-C01-V05,C01,7,reel,Why bath before kitchen,A Education,solution-aware,K&B,LEDGER,BLOCKED,,,,,,,,Verify Houzz planning-time and JLC cost stats
-C01-V06,C01,8,reel,Three questions before you sign,C Commentary,solution-aware,All,LEDGER,BLOCKED,,,,,,,,Owner must confirm asset ownership answer
-C01-V07,C01,9,reel,The leads you already paid for,B Demo,problem-aware,K&B,FOLLOWUP,OWNER_REVIEW_SCRIPT,,,,,,,,
-C01-C3,C01,10,carousel,Ask this before you sign,C Commentary,solution-aware,All,LEDGER,BLOCKED,,,,,,,,Depends on C01-V06
-C01-V08,C01,11,reel,Why I built Punchlist,E Founder,product-aware,All,LEDGER,BLOCKED,,,,,,,,Needs owner's real story
-C01-V09,C01,12,reel,The ledger,B Demo,solution-aware,K&B,LEDGER,BLOCKED,,,,,,,,Owner must confirm signed-job reporting is in delivery
-C01-C4,C01,13,carousel,The ledger stage by stage,B Demo,solution-aware,K&B,LEDGER,BLOCKED,,,,,,,,Depends on C01-V09
-C01-V10,C01,14,reel,Who this is for,E Founder,product-aware,K&B,LEDGER,OWNER_REVIEW_SCRIPT,,,,,,,,
+id,campaign,day,format,title,pillar,awareness,industry,cta_keyword,status,script_approved_by,approved_by,approved_at,approval_hash,raw_file,final_file,thumbnail_file,metricool_post_id,published_url,notes
+C01-V01,C01,1,reel,Cost per lead is the wrong number,A Education,problem-aware,K&B,SHEET,OWNER_REVIEW_SCRIPT,,,,,,,,,,
+C01-C1,C01,2,carousel,The signed-job math,A Education,problem-aware,K&B,MATH,OWNER_REVIEW_SCRIPT,,,,,,,,,,
+C01-V02,C01,3,reel,Seven contractors before you,C Commentary,problem-aware,K&B,SEVEN,OWNER_REVIEW_SCRIPT,,,,,,,,,,
+C01-V03,C01,4,reel,The first five minutes,B Demo,solution-aware,K&B,FIVE,BLOCKED,,,,,,,,,,Needs working demo booking flow or swap to whiteboard
+C01-V04,C01,5,reel,What qualified should mean,B Demo,solution-aware,K&B,QUALIFIED,BLOCKED,,,,,,,,,,Owner must confirm 5 qualification criteria
+C01-C2,C01,6,carousel,Qualified written down,B Demo,solution-aware,K&B,DEFINE,BLOCKED,,,,,,,,,,Depends on C01-V04 criteria
+C01-V05,C01,7,reel,Why bath before kitchen,A Education,solution-aware,K&B,BATH,BLOCKED,,,,,,,,,,Verify Houzz planning-time and JLC cost stats
+C01-V06,C01,8,reel,Three questions before you sign,C Commentary,solution-aware,All,VET,BLOCKED,,,,,,,,,,Owner must confirm asset ownership answer
+C01-V07,C01,9,reel,The leads you already paid for,B Demo,problem-aware,K&B,FOLLOWUP,BLOCKED,,,,,,,,,,Delivery-scope gate: confirm follow-up is built into every system before claiming it
+C01-C3,C01,10,carousel,Ask this before you sign,C Commentary,solution-aware,All,ASK,BLOCKED,,,,,,,,,,Depends on C01-V06
+C01-V08,C01,11,reel,Why I built Punchlist,E Founder,product-aware,All,WHY,BLOCKED,,,,,,,,,,Needs owner's real story
+C01-V09,C01,12,reel,The ledger,B Demo,solution-aware,K&B,LEDGER,BLOCKED,,,,,,,,,,Owner must confirm signed-job reporting is in delivery
+C01-C4,C01,13,carousel,The ledger stage by stage,B Demo,solution-aware,K&B,STAGES,BLOCKED,,,,,,,,,,Depends on C01-V09
+C01-V10,C01,14,reel,Who this is for,E Founder,product-aware,K&B,FIT,OWNER_REVIEW_SCRIPT,,,,,,,,,,

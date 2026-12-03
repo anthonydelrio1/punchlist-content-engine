@@ -8,7 +8,7 @@ Inputs: research/competitors/summary.md · research/voice-of-customer/summary.md
 | H1 | Best buyer = established K&B remodeler, $1M–$20M, already spending on leads or an agency and frustrated | K&B ranked #1 (4.05); VoC pains concentrate on paid-lead waste | INFERRED | High | Track industry + revenue of every DM/booked call | <30% of qualified calls are remodelers after 2 campaigns |
 | H2 | Lead with **bath** (and bath+kitchen) over large kitchens | ~$26K midrange bath, ~5-month planning vs 8.3 for kitchens (JLC C-v-V 2025; Houzz 2020) | INFERRED | Med | Split hooks bath vs kitchen | Kitchen hooks drive more qualified DMs |
 | H3 | "Exclusive / no shared leads / month-to-month" no longer differentiates | ≥5 competitors claim it | VERIFIED | High | — | — |
-| H4 | The ownable position is **"we track it to the signed job"** — cost per signed job, not cost per lead | No competitor found tying fees/reporting to signed revenue; VoC: owners can't tell what works | INFERRED | High | Measure saves/shares/DMs on ledger content vs other pillars | Ledger content underperforms on qualified DMs for 2 campaigns |
+| H4 | The ownable position is **"every inquiry tracked through to the signed job"** — measured in booked and held estimates during the 3 months (leading indicators) and signed jobs as they close, including after the term if reporting continues [delivery-scope gate] | No competitor found tying fees/reporting to signed revenue; VoC: owners can't tell what works | INFERRED | High | Measure saves/shares/DMs on ledger content vs other pillars | Ledger content underperforms on qualified DMs for 2 campaigns |
 | H5 | Without contractor proof, demonstration is the proof: show the system working on screen | Owner confirmed no DFY contractor proof | VERIFIED (gap) / INFERRED (fix) | High | Demo-video DM rate vs talking-head | Demos underperform education on qualified DMs |
 | H6 | Buyers distrust anything that sounds like an aggregator or a retainer agency | VoC objections 021, 027, 033, 073 | VERIFIED (sentiment) | High | Watch comment objections | — |
 | H7 | Views ≠ buyers; a small account of remodelers beats a large irrelevant one | Directive + owner audience note | INFERRED | High | Qualified-DM per 1K reach | — |
@@ -42,3 +42,9 @@ Bashing named competitors · stats without source · guarantee/price talk · gen
 
 ## 7. Biggest overlooked opportunity
 The owner's own sales calls are the best untapped VoC source for K&B specifically (public K&B quotes are thin). Pull recurring objections from recorded Punchlist calls into voc.csv each campaign.
+
+## v1.1 corrections after QA round 1 (2026-12-03)
+- H2/H4: bath planning (~5 months) exceeds the 3-month engagement, so signed jobs may land after the term. Position reframed to "every inquiry tracked through to the signed job"; in-term proof = qualified inquiries, booked and held estimates. Who logs signings and whether reporting continues after the term is an open owner question (gate: delivery-scope).
+- Attribution: one unique DM keyword per piece (see data/content.csv).
+- Lead magnets promised in CTAs now exist (assets/lead-magnets/); every freebie DM continues to the 3 qualification questions.
+- Launch is gated in code on website/funnel fixes and Metricool brand (data/launch-gates.csv).

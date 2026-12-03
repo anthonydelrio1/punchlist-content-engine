@@ -35,9 +35,13 @@ def probe(src):
 def detect_silences(src, noise_db, min_s):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(src), "-af", f"silencedetect=noise={noise_db}dB:d={min_s}",
                         "-f", "null", "-"], capture_output=True, text=True)
-    starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
-    ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
-    return list(zip(starts, ends))
+    out, start = [], None
+    for kind, val in re.findall(r"silence_(start|end): ([\d.]+)", r.stderr):  # events in order
+        if kind == "start":
+            start = float(val)
+        elif start is not None:
+            out.append((start, float(val))); start = None
+    return out
 
 
 def keep_segments(duration, silences, pad):
@@ -53,6 +57,14 @@ def keep_segments(duration, silences, pad):
     if cur < duration:
         keep.append((cur, duration))
     return keep
+
+
+def safe_srt(p):
+    """ffmpeg's subtitles filter breaks on paths with : , ' or spaces. Copy to a plain temp path."""
+    import tempfile
+    dst = Path(tempfile.gettempdir()) / ("pl_" + re.sub(r"[^A-Za-z0-9_.-]", "_", p.name))
+    dst.write_bytes(Path(p).read_bytes())
+    return str(dst)
 
 
 def srt_time(t):
@@ -89,6 +101,20 @@ def write_srt(cues, path):
                     encoding="utf-8")
 
 
+def chunk(cues, max_words=4):
+    """Split long caption cues into short on-screen chunks, timing each by its share of characters."""
+    out = []
+    for a, b, text in cues:
+        words = text.split()
+        groups = [words[i:i + max_words] for i in range(0, len(words), max_words)] or [[]]
+        total = sum(len(" ".join(g)) for g in groups) or 1
+        t = a
+        for g in groups:
+            d = (b - a) * len(" ".join(g)) / total
+            out.append((t, t + d, " ".join(g))); t += d
+    return out
+
+
 def transcribe(src, out_srt, model_name):
     try:
         from faster_whisper import WhisperModel
@@ -105,14 +131,18 @@ def main():
     p.add_argument("src"); p.add_argument("--id", required=True)
     p.add_argument("--srt", help="existing transcript (SRT) of the RAW footage")
     p.add_argument("--model", default="small.en")
-    p.add_argument("--noise", type=float, default=-35); p.add_argument("--min-silence", type=float, default=0.6)
+    p.add_argument("--noise", type=float, default=-35); p.add_argument("--min-silence", type=float, default=0.9)
+    p.add_argument("--mode", choices=["crop", "pad", "blur"], default="crop",
+                   help="crop: fill 9:16 (vertical/talking head). pad or blur: keep full frame (whiteboard, screen recordings)")
+    p.add_argument("--words", type=int, default=4, help="max words per caption chunk")
     p.add_argument("--pad", type=float, default=0.12); p.add_argument("--thumb-at", type=float, default=1.0)
     p.add_argument("--no-cut", action="store_true", help="skip silence removal")
     a = p.parse_args()
 
     src = Path(a.src)
     edit = ROOT / "editing" / a.id; edit.mkdir(parents=True, exist_ok=True)
-    (ROOT / "transcripts").mkdir(exist_ok=True)
+    for d in ("transcripts", "final-videos", "thumbnails"):
+        (ROOT / d).mkdir(exist_ok=True)
     log = {"id": a.id, "src": str(src), "warnings": []}
 
     info = probe(src)
@@ -135,8 +165,14 @@ def main():
     log["silences_removed"] = len(keep) - 1 if silences else 0
 
     select = "+".join(f"between(t,{s:.3f},{e:.3f})" for s, e in keep)
-    vf = (f"select='{select}',setpts=N/FRAME_RATE/TB,"
-          "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1")
+    frame = {
+        "crop": "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
+        "pad": "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:color=0x0F1B2D",
+        "blur": "split[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30[bg2];"
+                "[fg]scale=1080:1920:force_original_aspect_ratio=decrease[fg2];[bg2][fg2]overlay=(W-w)/2:(H-h)/2",
+    }[a.mode]
+    # fps=30 first: phone footage is variable frame rate, and select/setpts needs constant frames to stay in sync
+    vf = f"fps=30,select='{select}',setpts=N/FRAME_RATE/TB,{frame},setsar=1"
     af = f"aselect='{select}',asetpts=N/SR/TB,loudnorm=I=-14:TP=-1.5:LRA=11"
 
     cut = edit / "cut.mp4"
@@ -148,13 +184,13 @@ def main():
     final = ROOT / "final-videos" / f"{a.id}.draft.mp4"
     if raw_srt.exists():
         cues = [(remap(s, keep), remap(e, keep), t) for s, e, t in parse_srt(raw_srt.read_text(encoding="utf-8"))]
-        cues = [(s, e, t) for s, e, t in cues if e - s > 0.05]
+        cues = chunk([(s, e, t) for s, e, t in cues if e - s > 0.05], a.words)
         cut_srt = ROOT / "transcripts" / f"{a.id}.srt"
         write_srt(cues, cut_srt)
         style = ("FontName=Inter,FontSize=13,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H002D1B0F,"
                  "BorderStyle=1,Outline=2,Shadow=0,Alignment=2,MarginV=110")
         run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(cut), "-vf",
-             f"subtitles={cut_srt}:force_style='{style}'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+             f"subtitles=filename={safe_srt(cut_srt)}:force_style='{style}'", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
              "-c:a", "copy", str(final)])
         log["captions"] = str(cut_srt.relative_to(ROOT))
     else:

@@ -28,7 +28,7 @@ def page(tok, kind, slide, idx, total, photo_uri):
     title_size = 118 if kind != "carousel" else 84
     return f"""<!doctype html><html><head><meta charset=utf-8><style>
 *{{margin:0;box-sizing:border-box}} body{{width:{w}px;height:{h}px;{bg}color:{tok['paper']};font-family:{tok['font']};
-display:flex;flex-direction:column;justify-content:flex-end;padding:96px 84px {"260px" if kind!="carousel" else "110px"};position:relative}}
+display:flex;flex-direction:column;justify-content:center;padding:96px 84px {"260px" if kind!="carousel" else "110px"};position:relative}}
 .brand{{position:absolute;top:72px;left:84px;font-weight:800;letter-spacing:.08em;font-size:28px;text-transform:uppercase}}
 .brand span{{color:{tok['accent']}}}
 .count{{position:absolute;top:72px;right:84px;font-size:28px;opacity:.7}}
