@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push -u origin claude/hopeful-johnson-e9r3ja)",
+      "Bash(git push origin claude/hopeful-johnson-e9r3ja)",
+      "Bash(sha256sum:*)",
+      "Bash(bash tests/run_tests.sh)",
+      "Bash(python3 engine/pl.py status)",
+      "Bash(python3 engine/pl.py gates)",
+      "Bash(python3 engine/pl.py payload:*)"
+    ]
+  }
+}
