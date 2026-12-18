@@ -2,3 +2,10 @@
 *.mp4
 *.mov
 raw-footage/
+backups/
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+__pycache__/

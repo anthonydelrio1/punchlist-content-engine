@@ -3,7 +3,7 @@
 set -u
 SRC="$(cd "$(dirname "$0")/.." && pwd)"
 T="$(mktemp -d)"; cp -r "$SRC"/. "$T"; cd "$T"
-pass=0; fail=0
+pass=0; fail=0; skip=0
 ok(){ echo "PASS  $1"; pass=$((pass+1)); }
 no(){ echo "FAIL  $1"; fail=$((fail+1)); }
 expect_ok(){ if eval "$2" >/tmp/pl_out 2>&1; then ok "$1"; else no "$1"; tail -5 /tmp/pl_out; fi; }
@@ -57,5 +57,7 @@ expect_ok   "captions chunked to <=4 words"           "python3 -c \"import re;b=
 expect_ok   "short pause kept (0.3s)"                 "python3 -c \"import json;d=json.load(open('editing/T1/log.json'));assert d['silences_removed']==1\""
 expect_ok   "pad mode for screen/whiteboard"          "python3 engine/video.py tests/fixtures/sample.mp4 --id T2 --mode pad --no-cut | grep -q 1080x1920"
 expect_ok   "blur mode"                               "python3 engine/video.py tests/fixtures/sample.mp4 --id T3 --mode blur --no-cut | grep -q 1080x1920"
+if python3 -c "import playwright" 2>/dev/null; then
 expect_ok   "graphics render"                         "python3 engine/render.py templates/specs/C01-C1.json | grep -q C01-C1-06.png"
-echo; echo "$pass passed, $fail failed"; rm -rf "$T"; [ "$fail" -eq 0 ]
+else echo "SKIP  graphics render (playwright not installed; not counted as pass)"; skip=$((skip+1)); fi
+echo; echo "$pass passed, $fail failed, ${skip} skipped"; rm -rf "$T"; [ "$fail" -eq 0 ]

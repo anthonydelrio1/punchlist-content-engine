@@ -1,0 +1,11 @@
+# Model registry. IDs are placeholders until verified against current provider docs (Phase 3).
+# Do not hardcode model IDs anywhere else in code.
+providers:
+  xai:
+    docs_url: https://docs.x.ai
+    docs_verified_on: null      # must be set when verified
+    models: {}                  # fill from official model list
+  anthropic:
+    docs_url: https://docs.claude.com
+    docs_verified_on: null
+    models: {}

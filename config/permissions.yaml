@@ -1,0 +1,5 @@
+# Permission levels (spec section 7). Default for any unknown action = level 3.
+level_1_automatic: [research, draft, internal_analysis, internal_report, task_assignment, prepare_document]
+level_2_approval:  [send_external_email, client_communication, publish_ad, publish_content, change_live_campaign, edit_website, external_commitment]
+level_3_explicit:  [money_transfer, purchase, refund, contract_signature, banking_change, permanent_delete, legal_or_tax_submission]
+approval_binds: [action, recipient, amount, content_sha256]
