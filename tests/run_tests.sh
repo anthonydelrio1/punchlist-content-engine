@@ -60,4 +60,5 @@ expect_ok   "blur mode"                               "python3 engine/video.py t
 if python3 -c "import playwright" 2>/dev/null; then
 expect_ok   "graphics render"                         "python3 engine/render.py templates/specs/C01-C1.json | grep -q C01-C1-06.png"
 else echo "SKIP  graphics render (playwright not installed; not counted as pass)"; skip=$((skip+1)); fi
+expect_ok   "AI OS core (16 unit tests)"                "python3 -W ignore -m unittest tests.test_os"
 echo; echo "$pass passed, $fail failed, ${skip} skipped"; rm -rf "$T"; [ "$fail" -eq 0 ]
